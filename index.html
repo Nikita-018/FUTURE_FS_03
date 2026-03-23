@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crown Bakery | Royal Artisan Patisserie & Boulangerie</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">CROWN<span>BAKERY</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Heritage</a></li>
+            <li><a href="#menu">Royal Menu</a></li>
+            <li><a href="#stats">Our Reach</a></li>
+            <li><a href="#contact" class="gold-btn">Order Inquiry</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="zoom-out" data-aos-duration="1500">
+            <span class="gold-text">ESTABLISHED 1998</span>
+            <h1>The Royal Standard <br> of Artisan Baking</h1>
+            <p>Indulge in hand-crafted pastries, 24-hour fermented sourdough, and bespoke cakes designed for the most discerning palates.</p>
+            <div class="btn-group">
+                <a href="#menu" class="main-btn">Explore Collection</a>
+                <a href="#contact" class="alt-btn">Book Tasting</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-img" data-aos="fade-right">
+                <img src="https://images.pexels.com/photos/461060/pexels-photo-461060.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bakery Interior">
+                <div class="exp-badge">25 Years</div>
+            </div>
+            <div class="about-text" data-aos="fade-left">
+                <h2 class="section-title">Our Royal Story</h2>
+                <div class="underline"></div>
+                <p>What started as a small family oven in 1998 has transformed into the city's premier destination for luxury baking. At Crown Bakery, we believe time is the secret ingredient. Our sourdough rises for 24 hours, and our chocolate is sourced directly from Belgian masters.</p>
+                <p>Every croissant, every macaron, and every loaf is a testament to our dedication to the craft of traditional boulangerie.</p>
+                <div class="stats-row">
+                    <div class="stat-item"><h3>100%</h3><p>Organic Flour</p></div>
+                    <div class="stat-item"><h3>15</h3><p>Master Chefs</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="text-center" data-aos="fade-up">
+            <h2 class="section-title">Chef's Signature Collection</h2>
+            <div class="underline-center"></div>
+        </div>
+        
+        <div class="menu-grid">
+            <div class="product-card" data-aos="fade-up">
+                <div class="img-container">
+                    <img src="https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Artisan Sourdough">
+                </div>
+                <div class="product-info">
+                    <h3>Artisan Sourdough</h3>
+                    <p>Natural wild yeast, stone-baked for a perfect golden crust.</p>
+                    <span class="price">₹220</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop" alt="Chocolate Cake">
+                </div>
+                <div class="product-info">
+                    <h3>Belgian Truffle Cake</h3>
+                    <p>Layers of 64% cocoa ganache and silky smooth sponge.</p>
+                    <span class="price">₹850</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="img-container">
+                    <img src="https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Cookies">
+                </div>
+                <div class="product-info">
+                    <h3>Imperial Cookies</h3>
+                    <p>Buttery shortbread topped with sea salt and gold dust.</p>
+                    <span class="price">₹150</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats-section">
+        <div class="stat-card" data-aos="flip-up">
+            <i class="fas fa-users"></i>
+            <h3>15,000+</h3>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat-card" data-aos="flip-up" data-aos-delay="200">
+            <i class="fas fa-truck"></i>
+            <h3>50,000+</h3>
+            <p>Bakes Delivered</p>
+        </div>
+        <div class="stat-card" data-aos="flip-up" data-aos-delay="400">
+            <i class="fas fa-medal"></i>
+            <h3>12</h3>
+            <p>Culinary Awards</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-wrapper" data-aos="zoom-in">
+            <div class="contact-details">
+                <h2>Royal Inquiries</h2>
+                <p>Plan your wedding, corporate event, or custom celebration with our executive chefs. Your vision, our craft.</p>
+                <div class="contact-info-list">
+                    <p><i class="fas fa-map-marker-alt"></i> Viman nagar Road, Pune, India</p>
+                    <p><i class="fas fa-phone"></i> +91 7820 922 841</p>
+                    <p><i class="fas fa-envelope"></i> masterchef@crownbakery.com</p>
+                </div>
+            </div>
+            <form id="orderForm">
+                <input type="text" id="custName" placeholder="Full Name" required>
+                <input type="email" id="custEmail" placeholder="Email Address" required>
+                <textarea id="message" placeholder="Describe your requirement (e.g. 5kg Cake for Wedding on Dec 20th)" required></textarea>
+                <button type="submit" id="submitBtn">Submit Secure Inquiry</button>
+                <p id="statusMsg"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">CROWN<span>BAKERY</span></div>
+        <p>&copy; 2026 Crown Bakery. Project Submission. Built by Nikita.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 1000,
+                once: true,
+                offset: 100
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
